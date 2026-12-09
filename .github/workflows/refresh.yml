@@ -1,0 +1,31 @@
+name: Refresh the week's space news
+
+on:
+  schedule:
+    - cron: "17 9 * * 1" # Mondays 09:17 UTC — fresh before the week's play sessions
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the feed (NASA feeds, every link verified 200 + title match)
+        run: python3 build_feed.py
+      - name: Publish if it changed
+        run: |
+          if [ -f space-news.json ] && ! git diff --quiet -- space-news.json; then
+            git config user.name "space-news bot"
+            git config user.email "bot@openmoon.gg"
+            git add space-news.json
+            git commit -m "Refresh the week's entries ($(date -u +%F))"
+            git push
+          else
+            echo "nothing new verified this week — the published feed stays as it is"
+          fi

@@ -1,0 +1,56 @@
+{
+  "updated": "2026-12-09T14:45:25Z",
+  "entries": [
+    {
+      "id": "feed-https-science-nasa-gov-astrophysics-programs-physics-of-the-cosmos-com",
+      "date": "2026-12-09",
+      "title": "Habitable Worlds Observatory SIG Seminar, 16 Dec 2026",
+      "line": "This seminar will feature updates from the Project Office, CSIT, and recent HWO-related works.",
+      "link": {
+        "label": "Read it at NASA",
+        "href": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/habitable-worlds-observatory-sig-seminar-16-dec-2026/",
+        "expect": [
+          "2026",
+          "habitable",
+          "observatory",
+          "seminar",
+          "worlds"
+        ]
+      }
+    },
+    {
+      "id": "feed-https-www-nasa-gov-news-release-nasa-italian-space-agency-partner-to-b",
+      "date": "2026-12-08",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "line": "",
+      "link": {
+        "label": "Read it at NASA",
+        "href": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+        "expect": [
+          "agency",
+          "base",
+          "build",
+          "habitat",
+          "italian",
+          "launch"
+        ]
+      }
+    },
+    {
+      "id": "feed-https-science-nasa-gov-earth-earth-observatory-december-2026-satellite",
+      "date": "2026-12-08",
+      "title": "December 2026 Satellite Puzzler",
+      "line": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "link": {
+        "label": "Read it at NASA",
+        "href": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+        "expect": [
+          "2026",
+          "december",
+          "puzzler",
+          "satellite"
+        ]
+      }
+    }
+  ]
+}

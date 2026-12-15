@@ -1,54 +1,93 @@
 {
-  "updated": "2026-12-09T14:45:25Z",
+  "updated": "2026-12-15T06:41:08Z",
   "entries": [
     {
-      "id": "feed-https-science-nasa-gov-astrophysics-programs-physics-of-the-cosmos-com",
-      "date": "2026-12-09",
-      "title": "Habitable Worlds Observatory SIG Seminar, 16 Dec 2026",
-      "line": "This seminar will feature updates from the Project Office, CSIT, and recent HWO-related works.",
+      "id": "feed-https-www-nasa-gov-news-release-nasa-invites-media-to-boeings-starline",
+      "date": "2026-12-14",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "line": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station.",
       "link": {
         "label": "Read it at NASA",
-        "href": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/habitable-worlds-observatory-sig-seminar-16-dec-2026/",
+        "href": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
         "expect": [
-          "2026",
-          "habitable",
-          "observatory",
-          "seminar",
-          "worlds"
+          "boeing",
+          "invites",
+          "launch",
+          "media",
+          "nasa",
+          "starliner"
         ]
       }
     },
     {
-      "id": "feed-https-www-nasa-gov-news-release-nasa-italian-space-agency-partner-to-b",
-      "date": "2026-12-08",
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "id": "feed-https-www-nasa-gov-blogs-spacestation-2026-12-14-biotechnology-spacewa",
+      "date": "2026-12-14",
+      "title": "Biotechnology, Spacewalk Gear Start the Week for Expedition 75",
+      "line": "Expedition 75 began the week continuing a busy slate of biotechnology research and configuring a variety of NASA and Roscosmos spacewalking hardware.",
+      "link": {
+        "label": "Read it at NASA",
+        "href": "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/",
+        "expect": [
+          "biotechnology",
+          "expedition",
+          "gear",
+          "spacewalk",
+          "start",
+          "week"
+        ]
+      }
+    },
+    {
+      "id": "feed-https-science-nasa-gov-astrophysics-programs-cosmic-origins-community-",
+      "date": "2026-12-14",
+      "title": "Habitable Worlds Observatory Target of Opportunity Science Analysis Group (HWO TOO SAG)",
       "line": "",
       "link": {
         "label": "Read it at NASA",
-        "href": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+        "href": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/hwo-too-sag/",
         "expect": [
-          "agency",
-          "base",
-          "build",
-          "habitat",
-          "italian",
-          "launch"
+          "analysis",
+          "group",
+          "habitable",
+          "observatory",
+          "opportunity",
+          "science"
         ]
       }
     },
     {
-      "id": "feed-https-science-nasa-gov-earth-earth-observatory-december-2026-satellite",
-      "date": "2026-12-08",
-      "title": "December 2026 Satellite Puzzler",
-      "line": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "id": "feed-https-www-nasa-gov-blogs-commercialcrew-2026-12-14-ula-team-begins-ear",
+      "date": "2026-12-14",
+      "title": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
+      "line": "",
       "link": {
         "label": "Read it at NASA",
-        "href": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+        "href": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/",
         "expect": [
-          "2026",
-          "december",
-          "puzzler",
-          "satellite"
+          "atlas",
+          "begins",
+          "boeing",
+          "early",
+          "nasa",
+          "preps"
+        ]
+      }
+    },
+    {
+      "id": "feed-https-www-nasa-gov-news-release-kazakhstan-joins-artemis-accords-as-na",
+      "date": "2026-12-13",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "line": "",
+      "link": {
+        "label": "Read it at NASA",
+        "href": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+        "expect": [
+          "accords",
+          "artemis",
+          "joins",
+          "kazakhstan",
+          "nasa",
+          "reaches"
         ]
       }
     }
